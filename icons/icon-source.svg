@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="PentaPICK">
+<title>PentaPICK</title>
+<rect width="512" height="512" fill="#0b161c"/>
+<g transform="translate(256 256) scale(.78) translate(-256 -258)"><g fill="none" stroke="#7df3db" stroke-opacity="0.16" stroke-width="5"><polygon points="256.0,211.3 317.5,256.0 294.0,328.3 218.0,328.3 194.5,256.0"/><polygon points="256.0,146.6 379.0,236.0 332.0,380.7 180.0,380.7 133.0,236.0"/><line x1="256" y1="276" x2="256.0" y2="80.0"/><line x1="256" y1="276" x2="442.4" y2="215.4"/><line x1="256" y1="276" x2="371.2" y2="434.6"/><line x1="256" y1="276" x2="140.8" y2="434.6"/><line x1="256" y1="276" x2="69.6" y2="215.4"/></g>
+<defs><mask id="gap-app" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+<rect width="512" height="512" fill="#fff"/><polygon points="200.0,158.0 250.0,158.0 250.0,396.0 225.0,490.0 200.0,396.0" fill="#000" stroke="#000" stroke-width="30" stroke-linejoin="round"/></mask></defs>
+<polygon points="256.0,80.0 442.4,215.4 371.2,434.6 140.8,434.6 69.6,215.4" fill="none" stroke="#7df3db" stroke-width="26" stroke-linejoin="round" mask="url(#gap-app)"/>
+<path d="M246 178 H302 L346 228 L302 278 H246" fill="none" stroke="#e8a640" stroke-width="40" stroke-linejoin="miter"/>
+<polygon points="200.0,158.0 250.0,158.0 250.0,396.0 225.0,490.0 200.0,396.0" fill="#e8a640"/>
+<polygon points="225.0,158.0 250.0,158.0 250.0,396.0 225.0,490.0" fill="#c98a2b"/></g>
+</svg>
